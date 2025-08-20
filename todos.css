@@ -1,0 +1,218 @@
+*{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+#pag1 {
+width: 100%;
+background-color: #181818;
+}
+
+.cabecalho{
+width: 100%;
+height: 11vh;
+background-color: #181818;
+position: fixed;
+z-index: 10;
+display: flex;
+margin-top: -11vh;
+}
+
+#toggle {
+display: none;
+}
+
+.content {
+margin-top: -4.6%;
+display: none;
+width: 350px;
+height: 109.2vh;
+background-color: #212121;
+position: absolute;
+}
+
+#toggle:checked + .content {
+display: block;
+}
+
+.label1 {
+width: 158px;
+height: 11vh;
+background-color: #181818;
+display: flex;
+justify-content: center;
+align-items: center;
+cursor: pointer;
+}
+
+.label2 {
+width: 100%;
+height: 20.22vh;
+background-color: #181818;
+display: flex;
+justify-content: center;
+align-items: center;
+cursor: pointer;
+}
+
+.barras{
+position: absolute;
+margin-top: 9vh;
+margin-right: 55.6%;
+}
+
+.logocentro{
+margin-left: 37%;
+border-radius: 50%;
+}
+
+.txtmarca{
+font-size: 40px;    
+color: white;
+font-family: 'Montserrat',sans-serif;
+}
+
+.decoracao{
+background-color: #ff5e17;
+width: 100%;
+height: 10vh;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.botoesmenu{
+font-size: 40px;
+text-decoration: none;
+font-family: 'Montserrat',sans-serif;
+color: #ff5e17;
+}
+
+.botoesmenu:hover{
+transition: 0.7s;
+color: white;
+}
+
+.indiviadual{
+margin-top: 6vh;
+text-align: center;
+}
+
+.allitens{
+margin-top: 20vh;
+}
+
+.ferrari{
+width: 100%;
+height: 30vh;
+background-image: url(fgt_elite_160_full_width_banner_ferrair_2-1-1536x614.webp);
+background-position: center;
+margin-top: 11vh;
+}
+
+.alinhamentoitens{
+width: 100%;
+display: flex;
+justify-content: center;
+margin-top: 3vh;
+}
+
+.iten{
+width: 320px;
+background-color: #707070;
+border-radius: 7px;
+margin-left: 1%;
+margin-right: 1%;
+border: solid white 1px;
+}
+
+.baixo{
+width: 100%;
+margin-top: -0.6vh;
+border-bottom-left-radius: 7px;
+border-bottom-right-radius: 7px;
+padding: 15px;
+}
+
+.imagem{
+width: 100%;
+height: 22.1vh;   
+border-top-left-radius: 7px;
+border-top-right-radius: 7px;
+}
+
+.texto2{
+font-size: 20px;
+font-family: 'Montserrat',sans-serif;
+}
+
+.descricao{
+font-size: 16px;
+font-family: 'Montserrat',sans-serif;
+color: white;
+margin-top: 0.5vh;
+}
+
+.descricao1{
+font-size: 16px;
+font-family: 'Montserrat',sans-serif;
+color: white;
+margin-left: 2%;
+}
+
+.alinhacao{
+margin-top: 1.5vh;
+width: 100%;
+display: flex;
+align-items: center;
+}
+
+.icons2{
+margin-left: 6%;
+}
+
+.preco{
+margin-top: 1vh;
+font-size: 24px;
+font-family: 'Montserrat',sans-serif;
+font-weight: 600;
+}
+
+.oferta{
+padding: 1.4vh 38%;
+background-color: #ff5e17;
+text-decoration: none;
+font-size: 14px;
+font-family: 'Montserrat',sans-serif;
+border-radius: 4px;
+color: white;
+font-weight: 600;
+}
+
+.oferta:hover{
+background-color: #da4a0c;
+transition: 0.7s;
+}
+
+.alinhamentoof {
+margin-top: 1vh;
+width: 100%;
+display: flex;
+justify-content: center;
+}
+
+.lambo{
+width: 100%;
+height: 30vh;
+background-image: url(16_banner.webp);
+background-position: center;
+margin-top: 5vh;
+}
+
+.porshe{
+width: 100%;
+height: 30vh;
+background-image: url(porshe\ banner\ 2.png);
+margin-top: 5vh;
+}
